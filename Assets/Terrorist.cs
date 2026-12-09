@@ -1,7 +1,9 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 public class Terrorist : MonoBehaviour
 {
+    public float speed = 0.1f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,6 +21,18 @@ public class Terrorist : MonoBehaviour
                     Destroy(this.gameObject);
                 }
             }
+        }
+        
+        // Move towards player
+        GameObject player = GameObject.Find("PlayerCapsule");
+        Vector3 direction = (player.transform.position- this.transform.position).normalized;
+        this.transform.position += speed * direction;
+    }
+    private void OnTriggerEnter(Collider other) {
+        Debug.Log(other.gameObject);
+        if (other.gameObject.CompareTag("Player")) {
+            Debug.Log("Game over");
+            SceneManager.LoadScene("GameOver");
         }
     }
 }
