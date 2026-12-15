@@ -14,7 +14,7 @@ public class GameController : MonoBehaviour
         int count = FindObjectsByType<Terrorist>(FindObjectsSortMode.None).Length;
         if (count == 0) {
             Debug.Log("Level Complete");
-            SceneManager.LoadScene("YouWin");
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
             // TODO next scene //
         }
     }
