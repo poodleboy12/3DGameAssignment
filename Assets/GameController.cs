@@ -11,8 +11,9 @@ public class GameController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        int count = FindObjectsByType<Terrorist>(FindObjectsSortMode.None).Length;
-        if (count == 0) {
+        int terroistCount = FindObjectsByType<Terrorist>(FindObjectsSortMode.None).Length;
+        int alienCount = FindObjectsByType<UFO>(FindObjectsSortMode.None).Length;
+        if (terroistCount + alienCount == 0) {
             Debug.Log("Level Complete");
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
             // TODO next scene //

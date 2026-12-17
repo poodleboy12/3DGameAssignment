@@ -18,8 +18,9 @@ public class PlayerController : MonoBehaviour
             if (Physics.Raycast(ray, out RaycastHit hit)) {
                 Debug.Log("Hit: " + hit.collider.gameObject.name);
                 Terrorist t = hit.collider.gameObject.GetComponent<Terrorist>();
-                if (t != null) {
-                    Destroy(t.gameObject);
+                UFO u = hit.collider.gameObject.GetComponent<UFO>();
+                if (t != null || u != null) {
+                    Destroy(hit.collider.gameObject);
                 }
             }
         }
