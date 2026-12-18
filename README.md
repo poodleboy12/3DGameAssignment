@@ -6,7 +6,7 @@ A first-person shooter made in Unity for CS583. Fight through four infested faci
 | Name | Role |
 | --- | --- |
 | Beigehon Talebzadeh | Gameplay mechanics, zombie mechanics, and the zombie and pistol models |
-| Vazha Jatchvadze (ukilledthemall) | Level design, enemy variety, weapons, menus and HUD, lighting, visual and sound effects, and polish |
+| Vazha Jatchvadze (ukilledthemall) | Level design, enemy variety, weapons, menus and HUD, lighting, visual and sound effects, game design and polish |
 | Victor Garcia Cardenas | Sound design |
 
 ## How to play
