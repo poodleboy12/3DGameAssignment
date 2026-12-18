@@ -2,7 +2,12 @@
 
 A first-person shooter made in Unity for CS583. Fight through four infested facilities, find the keycards and reach the EXIT switch.
 
-**Team:** Beigehon Talebzadeh, Vazha Jatchvadze (ukilledthemall), Junior
+## Team
+| Name | Role |
+| --- | --- |
+| Beigehon Talebzadeh | Base game: player movement, camera, jumping, the first gun, zombie and UFO models, level setup |
+| Vazha Jatchvadze (ukilledthemall) | Levels, enemies and AI, weapons, menus, HUD, lighting and effects |
+| Junior | Sound design |
 
 ## How to play
 Open the project in Unity **6000.6.0f1**, open `Assets/Scenes/MainMenu.unity` and press **Play**.
