@@ -5,9 +5,9 @@ A first-person shooter made in Unity for CS583. Fight through four infested faci
 ## Team
 | Name | Role |
 | --- | --- |
-| Beigehon Talebzadeh | Base game: player movement, camera, jumping, the first gun, zombie and UFO models, level setup |
-| Vazha Jatchvadze (ukilledthemall) | Levels, enemies and AI, weapons, menus, HUD, lighting and effects |
-| Junior | Sound design |
+| Beigehon Talebzadeh | Gameplay mechanics, zombie mechanics, and the zombie and pistol models |
+| Vazha Jatchvadze (ukilledthemall) | Level design, enemy variety, weapons, menus and HUD, lighting, visual and sound effects, and polish |
+| Victor Garcia Cardenas | Sound design |
 
 ## How to play
 Open the project in Unity **6000.6.0f1**, open `Assets/Scenes/MainMenu.unity` and press **Play**.
