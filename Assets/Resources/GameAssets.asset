@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0ab3d3674e8a58bb95dc74dd798c911, type: 3}
+  m_Name: GameAssets
+  m_EditorClassIdentifier:
+  zombie: {fileID: 6109839011092886551, guid: d9e6f4142d05f4570a59711ce1a4071c, type: 3}
+  ufo: {fileID: 6564691377818765475, guid: 5cf03fb97dcb2479faccb3575017362c, type: 3}
+  bomb: {fileID: 7637273018430515638, guid: 18538b7b682744fc889522105f9b6991, type: 3}
+  rocket: {fileID: 919132149155446097, guid: 66f2112b75d4fe24ba51804c34ea2894, type: 3}
+  zombieFinish: {fileID: 2100000, guid: 78478fba5be6542cb51e851c99dc8d0c, type: 2}
+  walk: {fileID: 9100000, guid: 837f79bcbf98ea946b3c32443e6b3c48, type: 2}
+  attack: {fileID: 9100000, guid: 350c80f7b05ea874d8369b922616cf41, type: 2}
+  hurt: {fileID: 9100000, guid: 2a72f32275c21e546843cd191be2679f, type: 2}
+  death: {fileID: 9100000, guid: 6882b6fda1ca307409d32a3839b91e64, type: 2}
+  idle: {fileID: 9100000, guid: e5c689bb25e3a5b4dbeb4677f4810750, type: 2}
+  pistol: {fileID: 919132149155446097, guid: 4df3ce82db8e66645afd54ab1d5b0262, type: 3}
+  shotgun: {fileID: 919132149155446097, guid: f62f7dc06bd890d4aab43b8fd635fe02, type: 3}
+  chaingun: {fileID: 919132149155446097, guid: 2cf10fa706c7a4d42b5927d8e730f4e2, type: 3}
+  rifle: {fileID: 919132149155446097, guid: 33269b2b610f4c245a712795c1927939, type: 3}
+  launcher: {fileID: 0}
+  pistolFinish: {fileID: 2100000, guid: 9a57521ae42d5d9884c62afa1d3f4179, type: 2}
+  weaponSkins:
+  - {fileID: 2800000, guid: 0d6b1249a62d53f4e8900c84722db1f8, type: 3}
+  - {fileID: 2800000, guid: e781dc70aeb60d44f9dd7a4a02cfae58, type: 3}
+  - {fileID: 2800000, guid: 9ef818aed15542049ae0db5b3892e764, type: 3}
+  - {fileID: 2800000, guid: 89fc40a82916a0c449b689ff792cbaba, type: 3}
+  weaponNormals:
+  - {fileID: 2800000, guid: a21b6f6faa594df4fa1cb1794a16a4b3, type: 3}
+  - {fileID: 2800000, guid: 34ba857ac0ec86642b16ca7d9553e349, type: 3}
+  - {fileID: 2800000, guid: ce09599548bdf6549976b65ac6648c89, type: 3}
+  - {fileID: 2800000, guid: b5ce058bdf628bb4bb3304265b2ab7f6, type: 3}
+  surfaces:
+  - {fileID: 2100000, guid: 36fe0ab2882c5b0cb24177c387a1b869, type: 2}
+  - {fileID: 2100000, guid: f832db89c8f359bb90a3c944dda2b516, type: 2}
+  - {fileID: 2100000, guid: 4b106ba0543650ab9d690174bec18ad6, type: 2}
+  - {fileID: 2100000, guid: 806705c5b6365cc7b8604be907828285, type: 2}
+  - {fileID: 2100000, guid: 151e564abb02546b9e4934d391fffa98, type: 2}
+  - {fileID: 2100000, guid: 93b6246d27db572d8b0010fa9c86cd12, type: 2}
+  - {fileID: 2100000, guid: 09f150e989bd5fc4801f819e57aefd86, type: 2}
+  - {fileID: 2100000, guid: c8f0e9ada24b5c178731740d04c15e5b, type: 2}
+  - {fileID: 2100000, guid: 440ea326a5b65e6fbdecb3dd68a8aa1a, type: 2}
+  - {fileID: 2100000, guid: b7187490d38152da8c32ee29408e3155, type: 2}
+  - {fileID: 2100000, guid: 8c7b4a98b094542f95ff69c615a13e10, type: 2}
+  - {fileID: 2100000, guid: 5decaedbe8ba5a6392d0e5605828ba32, type: 2}
+  - {fileID: 2100000, guid: 22b8245db00151638b143d61ac65cf70, type: 2}
+  - {fileID: 2100000, guid: 37812e6b6dac5cd2a04515189f5d5b62, type: 2}
+  - {fileID: 2100000, guid: 8bf252a1d4335b6888a79819b49e87cd, type: 2}
+  - {fileID: 2100000, guid: dd37711f06ee52d4bbf2f98ca5f2b5c6, type: 2}
+  - {fileID: 2100000, guid: 020f2f3893335ac2822e1642061e352e, type: 2}
+  - {fileID: 2100000, guid: 06c304cba03b56748e3df98c1501a061, type: 2}
+  footsteps:
+  - {fileID: 8300000, guid: 72f526a6a9890f643a88e85a61c86c8a, type: 3}
+  - {fileID: 8300000, guid: 85016e0f2b01da248b9663dd49a161b0, type: 3}
+  - {fileID: 8300000, guid: 186de84b3207156479abe98f4958fed0, type: 3}
+  - {fileID: 8300000, guid: 1a91fcd19acf1e54bba0945d9f390849, type: 3}
+  - {fileID: 8300000, guid: 14e8a8d2158bec840b56c54f5266e692, type: 3}
+  - {fileID: 8300000, guid: 29841e7d5bbfb5b419c9ad16ca8bc4c1, type: 3}
+  - {fileID: 8300000, guid: dd1af302b8902684d9381de1f2d3a5af, type: 3}
+  - {fileID: 8300000, guid: 67c8b33e424ccdc4486edf538ab91c5a, type: 3}
+  - {fileID: 8300000, guid: 274649b0e221539409070ebf6c18918b, type: 3}
+  - {fileID: 8300000, guid: a3194b8bbc96ef84fab1f98f4b7dae3e, type: 3}
+  music: {fileID: 0}
+  zombieGroans:
+  - {fileID: 8300000, guid: 5f1c2a7e9b3d4c8a8e1f6b2d7a9c3e51, type: 3}
+  zombieHurt: {fileID: 0}
+  zombieDeath: {fileID: 8300000, guid: 8d2e4b6a1c3f4e7b9a5d2c8e6f1b3a72, type: 3}

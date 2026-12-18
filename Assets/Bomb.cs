@@ -1,22 +1,31 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
+
+// Grenade thrown by attack drones. Explodes on contact with anything.
 public class Bomb : MonoBehaviour
 {
-       
-    void OnCollisionEnter(Collision collision) {
-        Debug.Log("Bomb collision");
-        Bomb otherBomb = collision.gameObject.GetComponent<Bomb>();
-        if (otherBomb == null) {
-            Destroy(gameObject);
-        }
-        Debug.Log(collision.gameObject);
+    public float damage = 55;
+    private bool spent;
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.collider.GetComponentInParent<UFO>() == null && collision.collider.GetComponentInParent<Bomb>() == null) Burst();
     }
 
-    private void OnTriggerEnter(Collider other) {
-        Debug.Log(other.gameObject);
-        if (other.gameObject.CompareTag("Player")) {
-            Debug.Log("Game over");
-            SceneManager.LoadScene("GameOver");
-        }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.GetComponentInParent<PlayerController>() != null) Burst();
+    }
+
+    private void Update()
+    {
+        if (transform.position.y < .35f) Burst();
+    }
+
+    private void Burst()
+    {
+        if (spent) return;
+        spent = true;
+        Fx.Explosion(transform.position + Vector3.up * .3f, 3.6f, damage * RunState.EnemyDamage, false);
+        Destroy(gameObject);
     }
 }
